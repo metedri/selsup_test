@@ -18,7 +18,7 @@ npm test
 
 ## Вывод тестов:
 
-![Test results](./screenshots/tests.png)
+![Test results](./screenshots/test-results.png)
 
 ```
  ✓ src/ParamEditor.test.tsx (5) 518ms
